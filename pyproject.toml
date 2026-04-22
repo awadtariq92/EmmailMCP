@@ -8,6 +8,7 @@ dependencies = [
     "msal>=1.28",
     "httpx>=0.27",
     "anthropic>=0.40",
+    "simple-salesforce>=1.12",
 ]
 
 [project.scripts]
